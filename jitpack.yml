@@ -1,7 +1,7 @@
 # Written by KnightHat. Dedicated to the public domain under CC0 1.0 Universal.
 # SPDX-License-Identifier: CC0-1.0
 
-# JitPack builds a tag when somebody asks for it
+# JitPack builds a tag when somebody asks for it, see .github/workflows/release.yml
 jdk:
   - openjdk21
 install:
