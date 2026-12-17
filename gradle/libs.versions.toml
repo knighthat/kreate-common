@@ -1,0 +1,11 @@
+# Written by KnightHat. Dedicated to the public domain under CC0 1.0 Universal.
+# SPDX-License-Identifier: CC0-1.0
+
+[versions]
+agp = "9.5.3"
+kotlin = "2.5.0"
+minSdk = "24"
+
+[plugins]
+android-kotlin-multiplatform-library = { id = "com.android.kotlin.multiplatform.library", version.ref = "agp" }
+kotlin-multiplatform = { id = "org.jetbrains.kotlin.multiplatform", version.ref = "kotlin" }
