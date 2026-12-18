@@ -30,4 +30,34 @@ class NamesTest {
         listOf("BETTER_LYRICS", "LYRICS_PLUS", "LRCLIB", "YOUTUBE", "OPEN_SUBSONIC", "FILE"),
         LyricsProvider.entries.map { it.name }
     )
+
+    @Test
+    fun albumListSortNames() = assertEquals(
+        listOf(
+            "NAME", "ARTISTS", "YEAR", "SONG_COUNT", "EXPLICIT", "ORIGIN", "BOOKMARKED_AT",
+            "TOTAL_PLAY_TIME"
+        ),
+        AlbumListSort.entries.map { it.name }
+    )
+
+    @Test
+    fun artistListSortNames() = assertEquals(
+        listOf("NAME", "SONG_COUNT", "ORIGIN", "FOLLOW_SINCE", "TOTAL_PLAY_TIME"),
+        ArtistListSort.entries.map { it.name }
+    )
+
+    @Test
+    fun playlistListSortNames() = assertEquals(
+        listOf("NAME", "ORIGIN", "MONTHLY", "CREATED_AT", "UPDATED_AT", "SONG_COUNT"),
+        PlaylistListSort.entries.map { it.name }
+    )
+
+    @Test
+    fun playlistSongSortNames() = assertEquals(
+        listOf(
+            "POSITION", "NAME", "ARTISTS", "ALBUM", "ALBUM_POSITION", "DURATION", "EXPLICIT",
+            "ORIGIN", "LIKED_AT", "TOTAL_PLAY_TIME", "RELATIVE_PLAY_TIME"
+        ),
+        PlaylistSongSort.entries.map { it.name }
+    )
 }
