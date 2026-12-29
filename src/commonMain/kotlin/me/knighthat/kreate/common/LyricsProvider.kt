@@ -22,6 +22,9 @@ enum class LyricsProvider {
     /** LyricsPlus, the server of the YouLy+ extension: mostly per word. */
     LYRICS_PLUS,
 
+    /** KuGou, a Chinese music service: per word. */
+    KUGOU,
+
     /** LRCLIB, a free database of lyrics: plain or per line. */
     LRCLIB,
 

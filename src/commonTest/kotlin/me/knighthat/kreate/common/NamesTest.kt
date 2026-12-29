@@ -27,7 +27,7 @@ class NamesTest {
 
     @Test
     fun lyricsProviderNamesKeepTheSearchOrder() = assertEquals(
-        listOf("BETTER_LYRICS", "LYRICS_PLUS", "LRCLIB", "YOUTUBE", "OPEN_SUBSONIC", "FILE"),
+        listOf("BETTER_LYRICS", "LYRICS_PLUS", "KUGOU", "LRCLIB", "YOUTUBE", "OPEN_SUBSONIC", "FILE"),
         LyricsProvider.entries.map { it.name }
     )
 
