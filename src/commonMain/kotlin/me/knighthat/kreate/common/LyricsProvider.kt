@@ -22,6 +22,9 @@ enum class LyricsProvider {
     /** LyricsPlus, the server of the YouLy+ extension: mostly per word. */
     LYRICS_PLUS,
 
+    /** Paxsenix's Lyrically API: Apple Music's lyrics, mostly per word. */
+    PAXSENIX,
+
     /** KuGou, a Chinese music service: per word. */
     KUGOU,
 
